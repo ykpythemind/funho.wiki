@@ -10,3 +10,9 @@ directory=/home/ubuntu/go/src/github.com/ykpythemind/funho
 environment=CONFIGOR_ENV="production"
 ```
 
+
+```
+$ sudo supervisorctl reload
+$ sudo supervisorctl status funho
+$ sudo supervisorctl restart funho
+```
